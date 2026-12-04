@@ -113,7 +113,7 @@ python cli.py --help
 
 Tests use deterministic JSON fixtures and an autouse fixture that blocks raw socket connections. They substitute fake HTTP sessions and DNS resolvers; **no real network requests are needed or allowed during tests**. Test scenarios cover bad URL input, source errors, malformed JSON, HTTP redirects, oversized responses, DNS timeouts, missing results, confidentiality, exporting and offline CLI use.
 
-**Verified offline:** 60 unit tests passed locally, and the initial GitHub Actions workflow passed on Python 3.11, 3.12 and 3.13. Run `python scripts/live_smoke.py` for a best-effort live-source verification of `example.com` and JSON/CSV round-trips. Run the `visual-and-live-smoke` workflow for an actual Streamlit browser screenshot and synthetic export-download checks. This is not a claim of uninterrupted service availability: check the workflow logs for each provider's status.
+**Verified offline:** On 4 December 2026, the local checkout at commit `274faf5` passed all 60 tests in 2.50 seconds with Python 3.13.14. `python -m pip check` reported no broken requirements, and Git status remained clean after testing. These results describe that specific checkout and environment, not a performance guarantee. The initial GitHub Actions workflow also passed on Python 3.11, 3.12 and 3.13. Run `python scripts/live_smoke.py` for a best-effort live-source verification of `example.com` and JSON/CSV round-trips. Run the `visual-and-live-smoke` workflow for an actual Streamlit browser screenshot and synthetic export-download checks. This is not a claim of uninterrupted service availability: check the workflow logs for each provider's status.
 
 ## Known limitations / research questions
 
